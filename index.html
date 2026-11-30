@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://nicksouthey.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 
@@ -55,7 +55,7 @@
 <!-- HERO -->
 <section class="hero" id="home">
   <div class="hero-img-wrap">
-    <img src="hero.png" alt="Translator workspace" class="hero-bg-img">
+    <img src="hero.jpg" alt="Sunlit workspace with books by the window" class="hero-bg-img">
     <div class="hero-img-overlay"></div>
   </div>
   <div class="hero-text-block">
@@ -70,7 +70,7 @@
 <section class="about section" id="about">
   <div class="container about-grid">
     <div class="about-img-col">
-      <img src="about.png" alt="Professional workspace" class="about-img">
+      <img src="about.jpg" alt="Nick Southey — Translator and proofreader" class="about-img">
       <div class="about-credentials">
         <div class="cred-item"><span class="cred-num" data-i18n="cred1_num">15+</span><span class="cred-label" data-i18n="cred1">Years of experience</span></div>
         <div class="cred-item"><span class="cred-num" data-i18n="cred2_num">3</span><span class="cred-label" data-i18n="cred2">Languages</span></div>
@@ -97,7 +97,7 @@
 <!-- SERVICES -->
 <section class="services section" id="services">
   <div class="services-bg-wrap">
-    <img src="hero.png" alt="" class="services-bg-img" aria-hidden="true">
+    <img src="hero.jpg" alt="" class="services-bg-img" aria-hidden="true">
     <div class="services-bg-overlay"></div>
   </div>
   <div class="container services-inner">
@@ -304,24 +304,24 @@
     <form class="contact-form" onsubmit="submitContact(event)">
       <div class="field-group">
         <label for="cn" data-i18n="form_name">Full name</label>
-        <input type="text" id="cn" required>
+        <input type="text" id="cn" name="name" required>
       </div>
       <div class="field-group">
         <label for="ce" data-i18n="form_email">Email address</label>
-        <input type="email" id="ce" required>
+        <input type="email" id="ce" name="email" required>
       </div>
       <div class="field-group">
         <label for="cs" data-i18n="form_service">Service</label>
-        <select id="cs">
+        <select id="cs" name="service">
           <option value="" data-i18n="form_opt">— Please select —</option>
-          <option value="full" data-i18n="s1_title">Full translation</option>
-          <option value="hybrid" data-i18n="s2_title">Hybrid translation (MTPE)</option>
-          <option value="proof" data-i18n="s3_title">Proofreading</option>
+          <option value="Full translation" data-i18n="s1_title">Full translation</option>
+          <option value="Hybrid translation (MTPE)" data-i18n="s2_title">Hybrid translation (MTPE)</option>
+          <option value="Proofreading" data-i18n="s3_title">Proofreading</option>
         </select>
       </div>
       <div class="field-group full">
         <label for="cm" data-i18n="form_msg">Message</label>
-        <textarea id="cm" rows="5"></textarea>
+        <textarea id="cm" name="message" rows="5" required></textarea>
       </div>
       <button type="submit" class="btn-warm" data-i18n="form_btn">Send message</button>
     </form>
@@ -362,7 +362,7 @@
   </div>
 </footer>
 
-<script src="i18n.js"></script>
-<script src="main.js"></script>
+<script src="i18n.js?v=2"></script>
+<script src="main.js?v=2"></script>
 </body>
 </html>
